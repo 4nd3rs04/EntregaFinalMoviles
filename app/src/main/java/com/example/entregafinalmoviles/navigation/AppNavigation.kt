@@ -14,6 +14,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import com.example.entregafinalmoviles.view.SensoresScreen
 
 sealed class Destino(val ruta: String, val titulo: String, val icono: ImageVector) {
     data object Sensores : Destino("sensores", "Sensores", Icons.Default.Sensors)
@@ -33,7 +34,7 @@ fun AppNavigation(
         startDestination = Destino.Sensores.ruta,
         modifier = modifier
     ) {
-        composable(Destino.Sensores.ruta) { PantallaTemporal("Módulo de Sensores") }
+        composable(Destino.Sensores.ruta) { SensoresScreen() }
         composable(Destino.Pacientes.ruta) { PantallaTemporal("Módulo de Pacientes (Room)") }
         composable(Destino.Reportes.ruta) { PantallaTemporal("Módulo de Red (Retrofit)") }
     }
