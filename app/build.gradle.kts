@@ -60,7 +60,7 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended:1.7.6")
 
 // Room Database
-    val roomVersion = "2.6.1"
+    val roomVersion = "2.7.1"
     implementation("androidx.room:room-runtime:$roomVersion")
     implementation("androidx.room:room-ktx:$roomVersion")
     ksp("androidx.room:room-compiler:$roomVersion")
