@@ -16,10 +16,26 @@ class PacienteViewModel(application: Application) : AndroidViewModel(application
     val pacientes: StateFlow<List<Paciente>> = dao.obtenerTodos()
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
-    fun agregarPaciente(nombre: String, edad: Int, diagnostico: String) {
-        if (nombre.isBlank() || diagnostico.isBlank()) return
+    fun agregarPaciente(
+        nombre: String,
+        edad: Int,
+        sexo: String,
+        documento: String,
+        telefono: String,
+        estado: String
+    ) {
+        if (nombre.isBlank() || documento.isBlank()) return
         viewModelScope.launch {
-            dao.insertar(Paciente(nombre = nombre.trim(), edad = edad, diagnostico = diagnostico.trim()))
+            dao.insertar(
+                Paciente(
+                    nombre = nombre.trim(),
+                    edad = edad,
+                    sexo = sexo.trim(),
+                    documento = documento.trim(),
+                    telefono = telefono.trim(),
+                    estado = estado.trim()
+                )
+            )
         }
     }
 

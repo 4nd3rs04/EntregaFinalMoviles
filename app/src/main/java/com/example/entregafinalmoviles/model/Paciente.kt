@@ -9,5 +9,8 @@ data class Paciente(
     val id: Int = 0,
     val nombre: String,
     val edad: Int,
-    val diagnostico: String
+    val sexo: String,
+    val documento: String,
+    val telefono: String,
+    val estado: String
 )
