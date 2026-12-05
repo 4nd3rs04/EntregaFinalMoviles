@@ -16,6 +16,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import com.example.entregafinalmoviles.view.SensoresScreen
 import com.example.entregafinalmoviles.view.PacientesScreen
+import com.example.entregafinalmoviles.view.ReportesScreen
 
 sealed class Destino(val ruta: String, val titulo: String, val icono: ImageVector) {
     data object Sensores : Destino("sensores", "Sensores", Icons.Default.Sensors)
@@ -37,7 +38,7 @@ fun AppNavigation(
     ) {
         composable(Destino.Sensores.ruta) { SensoresScreen() }
         composable(Destino.Pacientes.ruta) {PacientesScreen() }
-        composable(Destino.Reportes.ruta) { PantallaTemporal("Módulo de Red (Retrofit)") }
+        composable(Destino.Reportes.ruta) { ReportesScreen() }
     }
 }
 
