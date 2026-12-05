@@ -37,13 +37,3 @@ com.example.entregafinalmoviles
 * **Persistencia:** Room 2.7.1 + KSP 2.0.2
 * **Red:** Retrofit 2.11.0 + Gson Converter
 * **Asincronía:** Kotlin Coroutines & StateFlow
-
-## Instalación y Ejecución
-
-1. Clonar el repositorio:
-   ```bash
-   git clone <URL_DE_TU_REPOSITORIO>
-   ```
-2. Abrir el proyecto en **Android Studio**.
-3. Sincronizar dependencias con **Gradle Sync**.
-4. Ejecutar en un emulador o dispositivo físico con Android (API 24+).
